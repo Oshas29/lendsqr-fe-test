@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+.active {
+  color: var(--color-success);
+  background: rgba(58, 183, 90, 0.16);
+}
+
+.pending {
+  color: var(--color-pending);
+  background: rgba(233, 178, 0, 0.18);
+}
+
+.inactive {
+  color: var(--color-inactive);
+  background: rgba(107, 122, 153, 0.18);
+}
+
+.blacklisted {
+  color: var(--color-danger);
+  background: rgba(228, 3, 59, 0.18);
+}

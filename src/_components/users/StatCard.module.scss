@@ -1,0 +1,32 @@
+.card {
+  background: var(--color-surface);
+  box-shadow: var(--color-shadow);
+  padding: 1.4rem 1.6rem;
+  display: grid;
+  gap: 0.875rem;
+  min-width: 180px;
+}
+
+.icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+}
+
+.label {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
