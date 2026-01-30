@@ -21,9 +21,13 @@ type AuthContextValue = {
 const AuthContext = createContext<AuthContextValue | undefined>(undefined);
 
 function getInitialAuthState() {
+  if (typeof window === "undefined") {
+    return { isAuthenticated: false, userEmail: undefined };
+  }
+
   const stored = localStorage.getItem(STORAGE_KEY);
 
-  if (typeof window === "undefined" || !stored) {
+  if (!stored) {
     return { isAuthenticated: false, userEmail: undefined };
   }
 
